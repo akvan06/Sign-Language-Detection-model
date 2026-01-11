@@ -10,7 +10,7 @@ import numpy as np
 # model_dict = pickle.load(open('./models/svm_model.p', 'rb')) 
 # model_dict = pickle.load(open('./models/gb_model.p', 'rb')) 
 # model_dict = pickle.load(open('./models/histgb_model.p', 'rb')) 
-model_dict = pickle.load(open('./models/stacked_model_new.p', 'rb')) 
+model_dict = pickle.load(open('./models\models\stacked_model_new.p', 'rb')) 
 
 labels = ['A','B','C','D','E','F','G','H','I','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y']
 
